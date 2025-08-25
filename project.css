@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.description{
+  padding: 15px 10px 15px 10px;
+}
+
+body {
+  font-family: 'Fraunces', sans-serif;
+  background-color:hsl(30, 38%, 92%) ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pro{
+  width: 100%;
+}
+.project-image{
+  width: 100%;
+}
+.project-image-2{
+  display: none;
+}
+.perfume{
+  font-family: 'Montserrat', sans-serif;
+  color:  hsl(228, 12%, 48%);
+  font-size: small;
+  margin-left: 13px;
+  margin-top: 17px;
+  text-transform: capitalize;
+
+}
+.french{
+  color: hsl(212, 21%, 14%);
+  margin-left: 13px;
+  margin-top: 15px;
+}
+.info{
+  color: hsl(228, 12%, 48%);
+  margin-left: 13px;
+  margin-top: 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: medium;
+}
+.discount-price{
+  color: hsl(158, 36%, 37%);
+  margin-left: 10px;
+  display: inline;
+}
+.original-price{
+  display: inline;
+  text-decoration: line-through;
+  color:  hsl(228, 12%, 48%);
+  font-size: small;
+  position: relative;
+  margin-left: 10px;
+}
+.a-cart{
+  text-decoration: none;
+  background-color:  hsl(158, 36%, 37%);
+  color: hsl(0, 0%, 100%);
+  border-radius: 10px;
+  width: 100%;
+  padding: 20px 0;
+  display: inline-block;
+  position: relative;
+}
+.a-cart:hover{
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(143, 65%, 21%);
+  cursor: grab;
+}
+.cart{
+  color: hsl(0, 0%, 100%);
+  text-align: center; 
+  margin-top: 15px;
+  font-size: smaller;
+  width: 100%;
+  font-family: 'Montserrat', sans-serif;
+}
+.price{
+  display: flex;
+  align-items: center;
+}
+@media (min-width:800px){
+   body{
+    width: 100%;
+    border-radius: 100px;
+    color:  hsl(30, 38%, 92%);
+   }
+   .project-image{
+    display: none;
+    
+   }
+   .project-image-2{
+    display: inline;
+    width: 300px;
+    border-radius: 10px 0 0 10px;
+    height: 100%;
+   }
+   .pro{
+    display: flex;
+    width: 600px;
+  }
+  .perfume{
+    margin-left: 4px;
+  }
+  .description{
+    margin-top: -15px;
+    font-family: 'Fraunces', sans-serif;
+    display: inline;
+    background-color:  hsl(0, 0%, 100%);
+    margin-top: 0px;
+    border-radius: 0 10px 10px 0;
+    padding: 2rem;
+  }
+  .info{
+    margin-top: 30px;
+    margin-left: 2px;
+    line-height: 25px;
+  }
+  .price{
+    margin-top: 40px;
+  }
+  .french{
+    margin-top: 20px;
+    margin-left: 2px;
+  }
+  .a-cart{
+    margin-left: 0px;
+  }
+  .discount-price{
+    margin-left: 2px;
+  }
+}
